@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "extensions": [
+    {
+      "tags": [
+        "integration"
+      ],
+      "version": "1.9.11",
+      "id": "spotify-web",
+      "display_name": "Spotify Web",
+      "description": "Fetch Spotify metadata via web API. Supports personalized playlists like Daily Mix, Discover Weekly, and more.",
+      "download_url": "https://raw.githubusercontent.com/QuopTron/bitly-extensions/main/extensions/spotify-web.bitly-ext",
+      "min_app_version": "4.3.0",
+      "category": "integration",
+      "name": "Spotify Web"
+    },
+    {
+      "tags": [
+        "download"
+      ],
+      "version": "2.1.2",
+      "id": "amazon",
+      "display_name": "Amazon Music",
+      "description": "Amazon Music metadata & download provider. Browse tracks, albums, artists, playlists. Downloads lossless and Dolby Atmos audio.",
+      "download_url": "https://raw.githubusercontent.com/QuopTron/bitly-extensions/main/extensions/amazon.bitly-ext",
+      "min_app_version": "4.3.0",
+      "category": "download",
+      "name": "Amazon Music"
+    },
+    {
+      "tags": [
+        "integration"
+      ],
+      "version": "1.2.5",
+      "id": "apple-music",
+      "display_name": "Apple Music",
+      "description": "Apple Music metadata, lyrics, and download provider. Fetches ISRC, label, copyright, genre, composer.",
+      "download_url": "https://raw.githubusercontent.com/QuopTron/bitly-extensions/main/extensions/apple-music.bitly-ext",
+      "min_app_version": "4.3.0",
+      "category": "integration",
+      "name": "Apple Music"
+    },
+    {
+      "tags": [
+        "download"
+      ],
+      "version": "1.0.3",
+      "id": "soundcloud",
+      "display_name": "SoundCloud",
+      "description": "SoundCloud metadata and download provider. Search tracks, albums, playlists, artists.",
+      "download_url": "https://raw.githubusercontent.com/QuopTron/bitly-extensions/main/extensions/soundcloud.bitly-ext",
+      "min_app_version": "4.3.0",
+      "category": "download",
+      "name": "SoundCloud"
+    },
+    {
+      "tags": [
+        "download"
+      ],
+      "version": "2.3.7",
+      "id": "ytmusic-spotiflac",
+      "display_name": "YouTube Music",
+      "description": "YouTube Music metadata & download provider. Search tracks, albums, playlists on YouTube Music.",
+      "download_url": "https://raw.githubusercontent.com/QuopTron/bitly-extensions/main/extensions/ytmusic-spotiflac.bitly-ext",
+      "min_app_version": "4.5.1",
+      "category": "download",
+      "name": "YouTube Music"
+    },
+    {
+      "tags": [
+        "download"
+      ],
+      "version": "1.1.4",
+      "id": "deezer",
+      "display_name": "Deezer",
+      "description": "Deezer metadata and download provider.",
+      "download_url": "https://raw.githubusercontent.com/QuopTron/bitly-extensions/main/extensions/deezer.bitly-ext",
+      "min_app_version": "4.3.0",
+      "category": "download",
+      "name": "Deezer"
+    },
+    {
+      "tags": [
+        "download"
+      ],
+      "version": "1.0.8",
+      "id": "pandora",
+      "display_name": "Pandora",
+      "description": "Pandora metadata and download provider. Handles Pandora track and album URLs.",
+      "download_url": "https://raw.githubusercontent.com/QuopTron/bitly-extensions/main/extensions/pandora.bitly-ext",
+      "min_app_version": "4.2.3",
+      "category": "download",
+      "name": "Pandora"
+    },
+    {
+      "tags": [
+        "download"
+      ],
+      "version": "1.0.3",
+      "id": "qobuz-web",
+      "display_name": "Qobuz",
+      "description": "Qobuz metadata and download provider.",
+      "download_url": "https://raw.githubusercontent.com/QuopTron/bitly-extensions/main/extensions/qobuz-web.bitly-ext",
+      "min_app_version": "4.5.0",
+      "category": "download",
+      "name": "Qobuz"
+    },
+    {
+      "tags": [
+        "download"
+      ],
+      "version": "1.0.5",
+      "id": "tidal-web",
+      "display_name": "Tidal",
+      "description": "TIDAL metadata and search provider using TIDAL public web endpoints.",
+      "download_url": "https://raw.githubusercontent.com/QuopTron/bitly-extensions/main/extensions/tidal-web.bitly-ext",
+      "min_app_version": "4.5.0",
+      "category": "download",
+      "name": "Tidal"
+    }
+  ],
+  "updated_at": "2026-05-30T22:48:52Z"
+}
