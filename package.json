@@ -1,0 +1,11 @@
+{
+  "name": "bitly-extensions",
+  "private": true,
+  "description": "Extensiones de Bitly y sus pruebas de resolución por identidad",
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
