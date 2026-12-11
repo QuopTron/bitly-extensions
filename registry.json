@@ -18,7 +18,7 @@
       "tags": [
         "download"
       ],
-      "version": "2.1.4",
+      "version": "2.1.5",
       "id": "amazon",
       "display_name": "Amazon Music",
       "description": "Amazon Music metadata & download provider. Browse tracks, albums, artists, playlists. Downloads lossless and Dolby Atmos audio.",
@@ -31,7 +31,7 @@
       "tags": [
         "integration"
       ],
-      "version": "1.3.3",
+      "version": "1.3.4",
       "id": "apple-music",
       "display_name": "Apple Music",
       "description": "Apple Music metadata, lyrics, and download provider. Fetches ISRC, label, copyright, genre, composer.",
@@ -70,7 +70,7 @@
       "tags": [
         "download"
       ],
-      "version": "1.1.5",
+      "version": "1.1.6",
       "id": "deezer",
       "display_name": "Deezer",
       "description": "Deezer metadata and download provider.",
