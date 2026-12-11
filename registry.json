@@ -5,7 +5,7 @@
       "tags": [
         "integration"
       ],
-      "version": "1.9.12",
+      "version": "1.9.13",
       "id": "spotify-web",
       "display_name": "Spotify Web",
       "description": "Fetch Spotify metadata via web API. Supports personalized playlists like Daily Mix, Discover Weekly, and more.",
