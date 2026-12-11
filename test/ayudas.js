@@ -52,7 +52,17 @@ function comparadorDeTextos() {
     return comunes / Math.max(palabrasUno.length, palabrasOtro.length);
   };
 
-  return { normalizeString: normalizar, compareStrings: comparar };
+  /// Cercanía de duraciones: 1 si son casi iguales, 0 si difieren de más.
+  const compararDuracion = (esperada, encontrada) => {
+    const uno = Number(esperada || 0);
+    const otro = Number(encontrada || 0);
+    if (!uno || !otro) return 0;
+    const desvio = Math.abs(uno - otro) / 1000;
+    const tolerancia = Math.max(3, (uno / 1000) * 0.02);
+    return desvio <= tolerancia ? 1 - desvio / (tolerancia * 4) : 0;
+  };
+
+  return { normalizeString: normalizar, compareStrings: comparar, compareDuration: compararDuracion };
 }
 
 /// Utilidades que algunas extensiones esperan del runtime (`utils.*`).
