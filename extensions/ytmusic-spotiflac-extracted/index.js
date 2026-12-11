@@ -1984,9 +1984,11 @@ function normalizarIdentidad(texto) {
 }
 
 function palabrasClave(texto) {
-  return normalizarIdentidad(texto)
-    .split(" ")
-    .filter(function (p) { return p.length > 2; });
+  var todas = normalizarIdentidad(texto).split(" ").filter(function (p) { return p.length > 0; });
+  var largas = todas.filter(function (p) { return p.length > 2; });
+  // Un título como «Go» o «Up» no tiene palabras de 3+ letras: sin este respaldo
+  // no habría contra qué comparar y esas canciones quedarían sin descarga.
+  return largas.length > 0 ? largas : todas;
 }
 
 /**
